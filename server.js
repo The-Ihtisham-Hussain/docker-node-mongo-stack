@@ -17,7 +17,8 @@ app.get("/getUsers", async (req, res) => {
 
     const db = client.db("apnacollege-db");
     const data = await db.collection('users').find({}).toArray();
-    
+
+
     client.close();
     res.send(data);
 });
