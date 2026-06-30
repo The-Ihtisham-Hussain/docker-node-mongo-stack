@@ -35,7 +35,7 @@ services:
 
   app:
 
-    image: ihtishamhussain/mytestapp
+    image: ihtishamhussain/mynewoptimizedapp
 
     container_name: testapp
 

@@ -32,8 +32,8 @@ defined in `compose.yaml`.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/docker-testapp.git
-   cd docker-testapp
+   git clone https://github.com/The-Ihtisham-Hussain/docker-node-mongo-stack.git
+   cd docker-node-mongo-stack
    ```
 
 2. Create a `.env` file in the project root (see `.env.example`):
@@ -49,6 +49,9 @@ defined in `compose.yaml`.
 
 4. Access the services:
    - App: `http://<server-ip>:5050`
+	or
+   - App: `http://localhost:5050`
+
    - Mongo Express (DB admin UI): `http://<server-ip>:8081`
 
 5. Stop the stack:
@@ -59,7 +62,7 @@ defined in `compose.yaml`.
 ## Project Structure
 
 ```
-docker-testapp/
+docker-node-mongo-stack/
 ├── compose.yaml        # Multi-container orchestration
 ├── Dockerfile           # Node.js app image definition
 ├── package.json
@@ -73,7 +76,7 @@ docker-testapp/
 
 - Credentials are passed via environment variables, not hardcoded, to avoid
   committing secrets to version control.
-- The app image (`ihtishamhussain/mytestapp`) is built separately and pushed
+- The app image (`ihtishamhussain/mynewoptimizedapp`) is built separately and pushed
   to Docker Hub; see `Dockerfile` for the build definition.
 
 ## What This Project Demonstrates
